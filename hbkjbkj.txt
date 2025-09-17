@@ -1,0 +1,55 @@
+lib
+ ┣ data
+ ┃ ┣ homework_data.dart
+ ┃ ┗ notice_board_data.dart
+ ┣ models
+ ┃ ┣ homework.dart
+ ┃ ┗ notice_board.dart
+ ┣ screens
+ ┃ ┣ calinder
+ ┃ ┃ ┗ calendarScreen.dart
+ ┃ ┣ commponte
+ ┃ ┃ ┗ swipeup.dart
+ ┃ ┣ home
+ ┃ ┃ ┣ homescrren.dart
+ ┃ ┃ ┣ notice_board_calendar.dart
+ ┃ ┃ ┗ notice_board_card.dart
+ ┃ ┣ homework
+ ┃ ┃ ┗ homeworkscreen.dart
+ ┃ ┣ login
+ ┃ ┃ ┣ login_screen.dart
+ ┃ ┃ ┗ signupScreen.dart
+ ┃ ┣ test_theme
+ ┃ ┃ ┣ test_appbar.dart
+ ┃ ┃ ┣ test_bottomsheet.dart
+ ┃ ┃ ┣ test_checkbox.dart
+ ┃ ┃ ┣ test_chip.dart
+ ┃ ┃ ┣ test_elevatebutton.dart
+ ┃ ┃ ┣ test_outlinedbutton.dart
+ ┃ ┃ ┣ test_text.dart
+ ┃ ┃ ┗ test_textformfield.dart
+ ┃ ┣ markhomescreenok.dart
+ ┃ ┣ markhomescreenOne.dart
+ ┃ ┣ markhomescreenTwo.dart
+ ┃ ┣ next.dart
+ ┃ ┗ splash_screen.dart.dart
+ ┣ utils
+ ┃ ┣ constants
+ ┃ ┃ ┣ api_constant.dart
+ ┃ ┃ ┗ colors.dart
+ ┃ ┗ theme
+ ┃ ┃ ┣ custom_themes
+ ┃ ┃ ┃ ┣ appbar_theme.dart
+ ┃ ┃ ┃ ┣ bottom_sheet_theme.dart
+ ┃ ┃ ┃ ┣ checkbox_theme.dart
+ ┃ ┃ ┃ ┣ chip_theme.dart
+ ┃ ┃ ┃ ┣ DialogTheme.dart
+ ┃ ┃ ┃ ┣ dialog_theme.dart
+ ┃ ┃ ┃ ┣ elevated_button_theme.dart
+ ┃ ┃ ┃ ┣ outlined_button_theme.dart
+ ┃ ┃ ┃ ┣ test_showdialog.dart
+ ┃ ┃ ┃ ┣ textformfield_theme.dart
+ ┃ ┃ ┃ ┣ text_button_theme.dart
+ ┃ ┃ ┃ ┗ text_theme.dart
+ ┃ ┃ ┗ theme.dart
+ ┗ main.dart

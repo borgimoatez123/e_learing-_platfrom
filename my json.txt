@@ -1,0 +1,127 @@
+// Rebuilt MongoDB Schema Based on Business Logic of the App
+{
+  "users": [
+    {
+      "_id": ObjectId,
+      "role": "student" | "teacher" | "admin",
+      "name": String,
+      "email": String,
+      "password": String,
+      "education_code": String,
+      "class_id": ObjectId, // only for student
+      "class_ids": [ObjectId], // only for teacher
+      "subjects": [String], // only for teacher
+      "profile": {
+        "photo_url": String,
+        "phone": String
+      }
+    }
+  ],
+
+  "classes": [
+    {
+      "_id": ObjectId,
+      "name": String,
+      "students": [ObjectId],
+      "teachers": [ObjectId],
+      "subjects": [
+        {
+          "name": String,
+          "teacher_id": ObjectId
+        }
+      ]
+    }
+  ],
+
+  "courses": [
+    {
+      "_id": ObjectId,
+      "title": String,
+      "description": String,
+      "teacher_id": ObjectId,
+      "class_id": ObjectId,
+      "subject": String,
+      "resources": [
+        {
+          "type": "pdf" | "video" | "text",
+          "url": String
+        }
+      ],
+      "is_online": Boolean
+    }
+  ],
+
+  "assignments": [
+    {
+      "_id": ObjectId,
+      "course_id": ObjectId,
+      "teacher_id": ObjectId,
+      "class_id": ObjectId,
+      "title": String,
+      "description": String,
+      "due_date": Date,
+      "submissions": [
+        {
+          "student_id": ObjectId,
+          "file_url": String,
+          "submitted_at": Date,
+          "grade": Number,
+          "feedback": String
+        }
+      ]
+    }
+  ],
+
+  "quizzes": [
+    {
+      "_id": ObjectId,
+      "title": String,
+      "questions": [
+        {
+          "question": String,
+          "choices": [String],
+          "correct_answer": String
+        }
+      ],
+      "target_class_id": ObjectId,
+      "teacher_id": ObjectId,
+      "course_id": ObjectId,
+      "due_date": Date,
+      "results": [
+        {
+          "student_id": ObjectId,
+          "answers": [String],
+          "score": Number,
+          "submitted_at": Date
+        }
+      ]
+    }
+  ],
+
+  "noticeboard": [
+    {
+      "_id": ObjectId,
+      "title": String,
+      "date": Date,
+      "description": String,
+      "type": "vacation" | "exam" | "info" | "event"
+    }
+  ],
+
+  "timetables": [
+    {
+      "_id": ObjectId,
+      "class_id": ObjectId,
+      "day": String, // e.g., "Monday"
+      "slots": [
+        {
+          "start_time": String,
+          "end_time": String,
+          "subject": String,
+          "room": String,
+          "teacher_id": ObjectId
+        }
+      ]
+    }
+  ]
+}
